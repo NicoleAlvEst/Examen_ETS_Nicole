@@ -1,2 +1,2 @@
 from .jugador_del_juego import jugador_del_juego
-from personajes import gestorPartida
+from .gestorPartida import gestorPartida
