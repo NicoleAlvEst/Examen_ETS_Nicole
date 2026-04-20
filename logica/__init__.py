@@ -1,1 +1,1 @@
-from .ejecucion_juego import ejecucionJuego
+from .ejecucion_juego import JugadorDelJuego

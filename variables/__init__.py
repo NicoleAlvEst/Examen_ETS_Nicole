@@ -1,0 +1,1 @@
+from .variables import victoria_aldeanos,victoria_lobos,no_linchado,aldeano,vidente,lobo,rol_desconocido,partida_continua

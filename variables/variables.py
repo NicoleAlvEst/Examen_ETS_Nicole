@@ -1,0 +1,8 @@
+victoria_lobos = "¡Victoria de los Lobos!"
+lobo = "lobo"
+vidente = "vidente"
+aldeano = "aldeano"
+rol_desconocido="Rol desconocido."
+victoria_aldeanos = "¡Victoria de los Aldeanos!"
+partida_continua = "La partida debe continuar..."
+no_linchado = "Nadie fue linchado." 

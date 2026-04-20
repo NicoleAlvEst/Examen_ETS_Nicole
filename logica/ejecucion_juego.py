@@ -1,9 +1,21 @@
-from personajes import gestorPartida
-class ejecucionJuego:
-    juego=gestorPartida()
-    juego.anadirJugador("Nacho", "lobo")
-    juego.anadirJugador("Elena", "vidente")
-    juego.anadirJugador("Carlos","aldeano")
-
-    print(juego.jugadores[0].AccionNocturna(juego.jugadores[2]))
-    print(juego.ComprobarVictoria())
+from variables import  vidente,lobo,aldeano,rol_desconocido
+class JugadorDelJuego:  
+    def __init__(self, nombre, Rol): 
+        self.Nombre = nombre 
+        self.rol=Rol 
+        self.esta_vivo=True
+        
+    def AccionNocturna(self, objetivo=None):  
+        if not self.esta_vivo:
+            return f"{self.Nombre} está muerto."
+            
+        if self.rol== lobo: 
+            if objetivo: 
+                objetivo.esta_vivo=False
+                return f"El lobo {self.Nombre} ha eliminado a {objetivo.Nombre}."
+        elif self.rol== vidente:
+            if objetivo: 
+                return f"La vidente {self.Nombre} ve que {objetivo.Nombre} es {objetivo.rol}."
+        elif self.rol == aldeano:
+            return f"El aldeano {self.Nombre} duerme profundamente."
+        return rol_desconocido
